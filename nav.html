@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar design</title>
+    <style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      nav{
+        padding:0 70px 0 70px;
+        width: 100%;
+        background-color: black;
+        box-shadow: 8px 10px 10px red;
+        display:flex;
+        justify-content:space-between;
+        align-items: center;
+
+      }
+      nav >ul{
+        display: flex;
+        gap: 40px;
+        list-style: none;
+      }
+      nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 10px;
+        font-weight: 900;
+        font-family: Tahoma, sans-serif;
+      }
+      nav a:active{
+        color: blueviolet;
+      }
+
+      nav li:hover{
+        scale:1.6;
+        transition: all ease-in-out.90s;
+      }
+      .logo img:hover{
+        scale: 1.5;
+        transition: all ease-in-out .90s;
+      }
+      
+    </style>
+
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="imgs/vogue.png"width="100"" alt="logo">
+        </div>
+        <ul>
+            <li>
+                <a href="navbar.html">home</a>
+            </li>
+            <li>
+                <a href="about.html">about us</a>
+            </li>
+            <li>
+                <a href="services.html">services</a>
+            </li>
+            <li>
+                <a href="contact.html">contact us</a>
+            </li>
+        </ul>
+    </nav>
+<table border="1">
+  <tr>
+    <th>SN</th>
+    <th>Color Name</th>
+    <th>Color Hex</th>
+    <th>Color RGB</th>
+    <th style="width:100px;">Color</th>
+  </tr>
+
+  <tr>
+    <td>1</td>
+    <td>Black</td>
+    <td>#000000</td>
+    <td>rgb(0,0,0)</td>
+    <td style="background-color: black;"></td>
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>White</td>
+    <td>#FFFFFF</td>
+    <td>rgb(255,255,255)</td>
+    <td style="background-color: white;"></td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>Gray</td>
+    <td>#808080</td>
+    <td>rgb(128,128,128)</td>
+    <td style="background-color: gray;"></td>
+  </tr>
+
+  <tr>
+    <td>4</td>
+    <td>Silver</td>
+    <td>#C0C0C0</td>
+    <td>rgb(192,192,192)</td>
+    <td style="background-color: silver;"></td>
+  </tr>
+
+  <tr>
+    <td>5</td>
+    <td>Dark Gray</td>
+    <td>#A9A9A9</td>
+    <td>rgb(169,169,169)</td>
+    <td style="background-color: darkgray;"></td>
+  </tr>
+
+  <tr>
+    <td>6</td>
+    <td>Light Gray</td>
+    <td>#D3D3D3</td>
+    <td>rgb(211,211,211)</td>
+    <td style="background-color: lightgray;"></td>
+  </tr>
+
+  <tr>
+    <td>7</td>
+    <td>Dim Gray</td>
+    <td>#696969</td>
+    <td>rgb(105,105,105)</td>
+    <td style="background-color: dimgray;"></td>
+  </tr>
+
+  <tr>
+    <td>8</td>
+    <td>White Smoke</td>
+    <td>#F5F5F5</td>
+    <td>rgb(245,245,245)</td>
+    <td style="background-color: whitesmoke;"></td>
+  </tr>
+
+  <tr>
+    <td>9</td>
+    <td>Crimson</td> 
+    <td>#DC143C</td>
+    <td>rgb(220,20,60)</td>
+    <td style="background-color: crimson;"></td>
+  </tr>
+
+  <tr>
+    <td>10</td>
+    <td>firebrick</td>
+    <td>#B22222</td>
+    <td>rgb(178,34,34)</td>
+    <td style="background-color: firebrick;"></td>
+  </tr>
+  
+  <tr>
+    <td>11</td>
+    <td>indianred</td>
+    <td>#cd5656</td>
+    <td>rgb(205,92,92)</td>
+    <td style="background-color: indianred;"></td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td>maroon</td>
+    <td>#800000</td>
+    <td>rgb(128,0,0)</td>
+    <td style="background-color: maroon;"></td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td>darkred</td>
+    <td>#B22222</td>
+    <td>rgb(178,34,34)</td>
+    <td style="background-color: darkred;"></td>
+  </tr>
+  <tr>
+    <td>14</td>
+    <td>light coral</td>
+    <td>#f08080</td>
+    <td>rgb(240,128,128)</td>
+    <td style="background-color: lightcoral;"></td>
+  </tr>
+  <tr>
+    <td>15</td>
+    <td>orange</td>
+    <td>#FFA500</td>
+    <td>rgb(255,165,0)</td>
+    <td style="background-color: ORANGE;"></td>
+  </tr>
+  <tr>
+    <td>16</td>
+    <td>DARK ORANGE</td>
+    <td>#FF8C00</td>
+    <td>rgb(255,140,0)</td>
+    <td style="background-color: darkorange;"></td>
+  </tr>
+  <tr>
+    <td>17</td>
+    <td>CORAL</td>
+    <td>#FF7F50</td>
+    <td>rgb(255,127,80)</td>
+    <td style="background-color: CORAL;"></td>
+  </tr>
+  <tr>
+    <td>18</td>
+    <td>TOMATO</td>
+    <td>#FF6347</td>
+    <td>rgb(255,99,71)</td>
+    <td style="background-color: tomato;"></td>
+  </tr>
+  <tr>
+    <td>19</td>
+    <td>CHOCOLATE</td>
+    <td>#D2691E</td>
+    <td>rgb(210,105,30)</td>
+    <td style="background-color: chocolate;"></td>
+  </tr>
+   <tr>
+    <td>20</td>
+    <td>BROWN</td>
+    <td>#A52A2A</td>
+    <td>rgb(165,42,42)</td>
+    <td style="background-color: brown;"></td>
+  </tr> 
+  <tr>
+    <td>21</td>
+    <td>SADDLE BROWN</td>
+    <td>#8B4513</td>
+    <td>rgb(139,69,19)</td>
+    <td style="background-color: saddlebrown;"></td>
+  </tr> 
+  <tr>
+    <td>22</td>
+    <td>SIENNA</td>
+    <td>#A0522D</td>
+    <td>rgb(160,82,45)</td>
+    <td style="background-color: SIENNA;"></td>
+  </tr> 
+  <tr>
+    <td>23</td>
+    <td>SANDYBROWN</td>
+    <td>#F4A460</td>
+    <td>rgb(244,164,96)</td>
+    <td style="background-color:sandybrown;"></td>
+  </tr>
+   <tr>
+    <td>24</td>
+    <td>GOLD</td>
+    <td>#FFD700</td>
+    <td>rgb(255,215,0)</td>
+    <td style="background-color: GOLD;"></td>
+  </tr> 
+  <tr>
+    <td>25</td>
+    <td>PERU</td>
+    <td>#CD853F</td>
+    <td>rgb(205,133,63)</td>
+    <td style="background-color: peru;"></td>
+  </tr> 
+  <tr>
+    <td>26</td>
+    <td>YELLOW</td>
+    <td>#FFFF00</td>
+    <td>rgb(255,255,0)</td>
+    <td style="background-color: YELLOW;"></td>
+  </tr> 
+  <tr>
+    <td>27</td>
+    <td>LIGHTYELLOW</td>
+    <td>#FFFFE0</td>
+    <td>rgb(255,255,224)</td>
+    <td style="background-color: lightyellow;"></td>
+  </tr>
+   <tr>
+    <td>28</td>
+    <td>LEMONCHIFFON</td>
+    <td>#FFFACD</td>
+    <td>rgb(255,250,205)</td>
+    <td style="background-color: lemonchiffon;"></td>
+  </tr> 
+  <tr>
+    <td>29</td>
+    <td>KHAKI</td>
+    <td>#FOE68C</td>
+    <td>rgb(240,230,140)</td>
+    <td style="background-color: KHAKI;"></td>
+  </tr>
+   <tr>
+    <td>30</td>
+    <td>PALE GOLDENROD</td>
+    <td>#EEE8AA</td>
+    <td>rgb(238,232,170)</td>
+    <td style="background-color: palegoldenrod;"></td>
+  </tr>
+   <tr>
+    <td>31</td>
+    <td>DARK KHAKI</td>
+    <td>#BDB76B</td>
+    <td>rgb(189,183,107)</td>
+    <td style="background-color: darkkhaki;"></td>
+  </tr>
+   <tr>
+    <td>32</td>
+    <td>OLIVE</td>
+    <td>#808000</td>
+    <td>rgb(128,128,0)</td>
+    <td style="background-color: olive;"></td>
+  </tr>
+   <tr>
+    <td>33</td>
+    <td>GREEN</td>
+    <td>#008000</td>
+    <td>rgb(0,128,0)</td>
+    <td style="background-color: GREEN;"></td>
+  </tr>
+   <tr>
+    <td>34</td>
+    <td>LIME</td>
+    <td>#00FF00</td>
+    <td>rgb(0,255,0)</td>
+    <td style="background-color: LIME;"></td>
+  </tr>
+   <tr>
+    <td>35</td>
+    <td>FOREST GREEN</td>
+    <td>#228B22</td>
+    <td>rgb(34,139,34)</td>
+    <td style="background-color: forestgreen;"></td>
+  </tr>
+   <tr>
+    <td>36</td>
+    <td>DARKGREEN</td>
+    <td>#006400</td>
+    <td>rgb(0,100,0)</td>
+    <td style="background-color: darkgreen;"></td>
+  </tr> 
+  <tr>
+    <td>37</td>
+    <td>OLIVE DRAB</td>
+    <td>#6B8E23</td>
+    <td>rgb(1O7,142,35)</td>
+    <td style="background-color: olivedrab;"></td>
+  </tr>
+   <tr>
+    <td>38</td>
+    <td>YELLOWGREEN</td>
+    <td>#9ACD32</td>
+    <td>rgb(154,205,50)</td>
+    <td style="background-color: yellowgreen;"></td>
+  </tr> 
+  <tr>
+    <td>39</td>
+    <td>SEA GREEN</td>
+    <td>#2E8B57</td>
+    <td>rgb(47,139,87)</td>
+    <td style="background-color:seagreen;"></td>
+  </tr> 
+  <tr>
+    <td>40</td>
+    <td>MEDIUM SEAGREEN</td>
+    <td>#3CB371</td>
+    <td>rgb(60,179,113)</td>
+    <td style="background-color:mediumseagreen;"></td>
+  </tr> 
+  <tr>
+    <td>41</td>
+    <td>SPRING GREEN</td>
+    <td>#A00FF7F</td>
+    <td>rgb(0,255,127)</td>
+    <td style="background-color: springgreen;"></td>
+  </tr> 
+  <tr>
+    <td>42</td>
+    <td>PALE GREEN</td>
+    <td>#98FB98</td>
+    <td>rgb(152,251,152)</td>
+    <td style="background-color: palegreen;"></td>
+  </tr> 
+  <tr>
+    <td>43</td>
+    <td>LIGHT GREEN</td>
+    <td>#90EE90</td>
+    <td>rgb(144,238,144)</td>
+    <td style="background-color: lightgreen;"></td>
+  </tr>
+   <tr>
+    <td>44</td>
+    <td>CHARTREUSE</td>
+    <td>#7FFF00</td>
+    <td>rgb(127,255,0)</td>
+    <td style="background-color: chartreuse;"></td>
+  </tr> 
+  <tr>
+    <td>45</td>
+    <td>LAWNGREEN</td>
+    <td>#7CFC00</td>
+    <td>rgb(124,252,0)</td>
+    <td style="background-color: lawngreen;"></td>
+  </tr>
+   <tr>
+    <td>46</td>
+    <td>AQUA</td>
+    <td>#OOFFFF</td>
+    <td>rgb(0,255,255)</td>
+    <td style="background-color: AQUA;"></td>
+  </tr> 
+  <tr>
+    <td>47</td>
+    <td>TEAL</td>
+    <td>#008080</td>
+    <td>rgb(0,128,128)</td>
+    <td style="background-color: TEAL;"></td>
+  </tr> 
+  <tr>
+    <td>48</td>
+    <td>TURQUOISE</td>
+    <td>#4OEODO</td>
+    <td>rgb(64,244,208)</td>
+    <td style="background-color:turquoise;"></td>
+  </tr> 
+  <tr>
+    <td>49</td>
+    <td>LIGHT SEA GREEN</td>
+    <td>#20B2AA</td>
+    <td>rgb(32,178,70)</td>
+    <td style="background-color: lightseagreen;"></td>
+  </tr>
+   <tr>
+    <td>50</td>
+    <td>AQUAMARINE</td>
+    <td>#7FFFD4</td>
+    <td>rgb(127,255,212)</td>
+    <td style="background-color: aquamarine;"></td>
+  </tr>
+   <tr>
+    <td>51</td>
+    <td>POWDERBLUE</td>
+    <td>#B0E0E6</td>
+    <td>rgb(176,224,230)</td>
+    <td style="background-color: powderblue;"></td>
+  </tr> 
+  <tr>
+    <td>52</td>
+    <td>CADETBLUE</td>
+    <td>#5F9EAD</td>
+    <td>rgb(95,158,160)</td>
+    <td style="background-color: cadetblue;"></td>
+  </tr>
+   <tr>
+    <td>53</td>
+    <td>MEDIUM AQUAMARINE</td>
+    <td>#66CDAA</td>
+    <td>rgb(102,205,170)</td>
+    <td style="background-color: mediumaquamarine;"></td>
+  </tr> 
+  <tr>
+    <td>54</td>
+    <td>PALE TURQUOISE</td>
+    <td>#AFEEEE</td>
+    <td>rgb(175,238,238)</td>
+    <td style="background-color: paleturquoise;"></td>
+  </tr>
+   <tr>
+    <td>55</td>
+    <td>DARK TURQUOISE</td>
+    <td>#Q0CED1</td>
+    <td>rgb(0,206,209)</td>
+    <td style="background-color: darkturquoise;"></td>
+  </tr> 
+  <tr>
+    <td>56</td>
+    <td>BLUE</td>
+    <td>#0000FF</td>
+    <td>rgb(0,0,255)</td>
+    <td style="background-color: blue;"></td>
+  </tr>
+   <tr>
+    <td>57</td>
+    <td>NAVY</td>
+    <td>#000080</td>
+    <td>rgb(0,0,128)</td>
+    <td style="background-color: navy;"></td>
+  </tr>
+   <tr>
+    <td>58</td>
+    <td>DARKBLUE</td>
+    <td>#00008B</td>
+    <td>rgb(0,0,139)</td>
+    <td style="background-color: darkblue;"></td>
+  </tr> 
+  <tr>
+    <td>59</td>
+    <td>ROYALBLUE</td>
+    <td>#4169E1</td>
+    <td>rgb(65,105,225)</td>
+    <td style="background-color: royalblue;"></td>
+  </tr> 
+  <tr>
+    <td>60</td>
+    <td>STEEL BLUE</td>
+    <td>#4682B4</td>
+    <td>rgb(70,130,180)</td>
+    <td style="background-color: steelblue;"></td>
+  </tr>
+   <tr>
+    <td>61</td>
+    <td>CORNFLOWER BLUE</td>
+    <td>#6495ED</td>
+    <td>rgb(100,139,237)</td>
+    <td style="background-color: cornflowerblue;"></td>
+  </tr>
+   <tr>
+    <td>62</td>
+    <td>SKYBLUE</td>
+    <td>#87CEEB</td>
+    <td>rgb(135,206,235)</td>
+    <td style="background-color: skyblue;"></td>
+  </tr>
+   <tr>
+    <td>63</td>
+    <td>DEEP SKYBLUE</td>
+    <td>#00BFFF</td>
+    <td>rgb(0,195,255)</td>
+    <td style="background-color: skyblue;"></td>
+  </tr>
+   <tr>
+    <td>64</td>
+    <td>DODGER BLUE</td>
+    <td>#1E9OFF</td>
+    <td>rgb(30,144,255)</td>
+    <td style="background-color: dodgerblue;"></td>
+  </tr>
+   <tr>
+    <td>65</td>
+    <td>AZURE</td>
+    <td>#F0FFFF</td>
+    <td>rgb(240,255,255)</td>
+    <td style="background-color: azure;"></td>
+  </tr> 
+  <tr>
+    <td>66</td>
+    <td>LIGHT SKYBLUE</td>
+    <td>#87CEFA</td>
+    <td>rgb(135,206,250)</td>
+    <td style="background-color: lightskyblue;"></td>
+  </tr> 
+  <tr>
+    <td>67</td>
+    <td>MIDNIGHT BLUE</td>
+    <td>#191970</td>
+    <td>rgb(25,25,112)</td>
+    <td style="background-color: midnightblue;"></td>
+  </tr>
+   <tr>
+    <td>68</td>
+    <td>SLATE GRAY</td>
+    <td>#708090</td>
+    <td>rgb(112,128,144)</td>
+    <td style="background-color: slategray;"></td>
+  </tr>
+   <tr>
+    <td>69</td>
+    <td>PURPLE</td>
+    <td>#800080</td>
+    <td>rgb(128,0,128)</td>
+    <td style="background-color: purple;"></td>
+  </tr>
+   <tr>
+    <td>70</td>
+    <td>MAGENTA</td>
+    <td>#FF00FF</td>
+    <td>rgb(255,0,255)</td>
+    <td style="background-color: MAGNETA;"></td>
+  </tr>
+   <tr>
+    <td>71</td>
+    <td>VIOLET</td>
+    <td>#EE82EE</td>
+    <td>rgb(238,130,238)</td>
+    <td style="background-color: violet;"></td>
+  </tr> 
+  <tr>
+    <td>71</td>
+    <td>ORCHID</td>
+    <td>#DA70D6</td>
+    <td>rgb(218,112,214)</td>
+    <td style="background-color: orchid;"></td>
+  </tr> 
+  <tr>
+    <td>72</td>
+    <td>THISTLE</td>
+    <td>#D8BFD8</td>
+    <td>rgb(216,191,216)</td>
+    <td style="background-color: thistle;"></td>
+  </tr>
+   <tr>
+    <td>73</td>
+    <td>PLUM</td>
+    <td>#DDA0DD</td>
+    <td>rgb(221,160,221)</td>
+    <td style="background-color: plum;"></td>
+  </tr>
+   <tr>
+    <td>74</td>
+    <td>LAVENDER</td>
+    <td>#E6E6FA</td>
+    <td>rgb(230,230,250)</td>
+    <td style="background-color: LAVENDER;"></td>
+  </tr>
+   <tr>
+    <td>75</td>
+    <td>MEDIUM PURPLE</td>
+    <td>#937ODB</td>
+    <td>rgb(147,112,219)</td>
+    <td style="background-color: mediumpurple;"></td>
+  </tr> 
+  <tr>
+    <td>76</td>
+    <td>blueviolet</td>
+    <td>#BA2BE2</td>
+    <td>rgb(138,43,226)</td>
+    <td style="background-color: blueviolet;"></td>
+  </tr>
+  <tr>
+    <td>77</td>
+    <td>INDIGO</td>
+    <td>#4B0082</td>
+    <td>rgb(75,0,130)</td>
+    <td style="background-color: INDIGO;"></td>
+  </tr> 
+  <tr>
+    <td>78</td>
+    <td>PINK</td>
+    <td>#FFC0CB</td>
+    <td>rgb(255,192,203)</td>
+    <td style="background-color: PINK;"></td>
+  </tr>
+  <tr>
+    <td>79</td>
+    <td>LIGHT PINK</td>
+    <td>#FFB6C1</td>
+    <td>rgb(255,182,193)</td>
+    <td style="background-color: lightpink;"></td>
+  </tr> 
+  <tr>
+    <td>80</td>
+    <td>DEEP PINK</td>
+    <td>#FF1493</td>
+    <td>rgb(255,20,147)</td>
+    <td style="background-color: deeppink;"></td>
+  </tr> 
+  <tr>
+    <td>81</td>
+    <td>HOT PINK</td>
+    <td>#FF69B4</td>
+    <td>rgb(255,105,180)</td>
+    <td style="background-color: hotpink;"></td>
+  </tr>
+   <tr>
+    <td>82</td>
+    <td>PALE VIOLET RED</td>
+    <td>#DB7093</td>
+    <td>rgb(219,112,147)</td>
+    <td style="background-color: palevioletred;"></td>
+  </tr> 
+  <tr>
+    <td>83</td>
+    <td>MEDIUM VIOLET RED</td>
+    <td>#C71585</td>
+    <td>rgb(199,21,133)</td>
+    <td style="background-color: mediumvioletred;"></td>
+  </tr> 
+  <tr>
+    <td>84</td>
+    <td>MAROON</td>
+    <td>#B03060</td>
+    <td>RGB(176,48,96)</td>
+    <td style="background-color: maroon;"></td>
+  </tr>
+   <tr>
+    <td>85</td>
+    <td>DARK SALMON</td>
+    <td>#E9967A</td>
+    <td>rgb(233,150,1222)</td>
+    <td style="background-color: darksalmon;"></td>
+  </tr>
+   <tr>
+    <td>86</td>
+    <td>MOCCASIN</td>
+    <td>#FFE4B5</td>
+    <td>rgb(255,228,181)</td>
+    <td style="background-color: moccasin;"></td>
+  </tr> 
+  <tr>
+    <td>87</td>
+    <td>PAPAYA WHIP</td>
+    <td>#FFEFDS</td>
+    <td>rgb(255,239,213)</td>
+    <td style="background-color: papayawhip;"></td>
+  </tr>
+   <tr>
+    <td>88</td>
+    <td>BLANCHEDALMOND</td>
+    <td>#FFEBCD</td>
+    <td>rgb(255,235,205)</td>
+    <td style="background-color: blanchedalmond;"></td>
+  </tr>
+  <tr>
+    <td>89</td>
+    <td>NAVAJO WHITE</td>
+    <td>#FFDEAD</td>
+    <td>rgb(255,222,173)</td>
+    <td style="background-color: navajowhite;"></td>
+  </tr> <tr>
+    <td>90</td>
+    <td>HONEYDEW</td>
+    <td>#FOFFF0</td>
+    <td>rgb(240,255,240)</td>
+    <td style="background-color: honeydew;"></td>
+  </tr>
+   <tr>
+    <td>91</td>
+    <td>MINTCREAM</td>
+    <td>#F5FFFA</td>
+    <td>rgb(245,255,250)</td>
+    <td style="background-color: mintcream;"></td>
+  </tr>
+   <tr>
+    <td>92</td>
+    <td>GHOSTWHITE</td>
+    <td>#F8F8FF</td>
+    <td>rgb(248,248,255)</td>
+    <td style="background-color: ghostwhite;"></td>
+  </tr>
+   <tr>
+    <td>93</td>
+    <td>DARK OLIVEGREEN</td>
+    <td>#A52A2A</td>
+    <td>rgb(165,42,42)</td>
+    <td style="background-color: darkolivegreen;"></td>
+  </tr>
+   <tr>
+    <td>94</td>
+    <td>INDIGO</td>
+    <td>#4B0082</td>
+    <td>rgb(75,0,130)</td>
+    <td style="background-color: indigo;"></td>
+  </tr>
+   <tr>
+    <td>96</td>
+    <td>ANTIQUE WHITE</td>
+    <td>#FAEBD7</td>
+    <td>rgb(250,235,215)</td>
+    <td style="background-color: antiquewhite;"></td>
+  </tr> 
+  <tr>
+    <td>97</td>
+    <td>MISTYROSE</td>
+    <td>#FFE4E1</td>
+    <td>rgb(255,228,225)</td>
+    <td style="background-color: mistyrose;"></td>
+  </tr> 
+  <tr>
+    <td>98</td>
+    <td>SLATGRAY</td>
+    <td>#F88379</td>
+    <td>rgb(248,131,121)</td>
+    <td style="background-color: slategray;"></td>
+  </tr> 
+  <tr>
+    <td>99</td>
+    <td>LAVENDER BLUSH</td>
+    <td>#FFF0F5</td>
+    <td>rgb(255,240,245)</td>
+    <td style="background-color: lavenderblush;"></td>
+  </tr> 
+  <tr>
+    <td>100</td>
+    <td>MINCREAM</td>
+    <td>#3EB489</td>
+    <td>rgb(62,180,137)</td>
+    <td style="background-color: mintcream;"></td>
+  </tr> 
+  </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

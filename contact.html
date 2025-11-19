@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar design</title>
+    <style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      nav{
+        padding:0 70px 0 70px;
+        width: 100%;
+        background-color: black;
+        box-shadow: 8px 10px 10px red;
+        display:flex;
+        justify-content:space-between;
+        align-items: center;
+
+      }
+      nav >ul{
+        display: flex;
+        gap: 40px;
+        list-style: none;
+      }
+      nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 10px;
+        font-weight: 900;
+        font-family: Tahoma, sans-serif;
+      }
+      nav a:active{
+        color: blueviolet;
+      }
+
+      nav li:hover{
+        scale:1.6;
+        transition: all ease-in-out.90s;
+      }
+      .logo img:hover{
+        scale: 1.5;
+        transition: all ease-in-out .90s;
+      }
+      
+    </style>
+
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="imgs/vogue.png"width="100"" alt="logo">
+        </div>
+        <ul>
+            <li>
+                <a href="navbar.html">home</a>
+            </li>
+            <li>
+                <a href="about.html">about us</a>
+            </li>
+            <li>
+                <a href="services.html">services</a>
+            </li>
+            <li>
+                <a href="contact.html">contact us</a>
+            </li>
+        </ul>
+    </nav>
+    <h1>contact</h1>
+</body>
+</html>

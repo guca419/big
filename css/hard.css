@@ -1,0 +1,43 @@
+#para1{
+background: linear-gradient(to right,pink,rgb(135, 23, 23));    
+color: #fff;
+}
+.e{
+    font-size: 38px;
+    color: #444;
+}
+{
+    font-type:bold
+
+}
+main{
+    color:red
+}
+table {
+    width:100%;
+    border-collapse: collapse;
+    margin-bottom: 60px;
+}
+th,td{
+
+    border:solid 2px #591c1c;
+    padding: 10px;
+}
+td{
+    text-align: center;
+    text-transform:capitalize ;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+thead{
+    background-color: red !important;
+    color:#fff !important;
+}
+tbody tr:nth-child(odd){
+    background-color: #ddd;
+
+}
+tfoot{
+    background-color: skyblue;
+
+}
+    
